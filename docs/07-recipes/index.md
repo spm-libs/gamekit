@@ -7,3 +7,5 @@ How to do common things in a game with the kit. Every recipe assumes the project
 - [An engine package](03-engine-package.md): typed functions for the engine's events, in a package of its own.
 - [Inventory and crafting](04-inventory-crafting.md): an inventory over the engine's slots, recipes, and commands to drive them.
 - [Effect timers on the HUD](05-effect-timers.md): countdowns that update once a second.
+
+Next: [Keeping state over a hot-reload](01-hot-reload.md).

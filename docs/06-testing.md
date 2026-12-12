@@ -138,3 +138,5 @@ host.onFrame((dt) => {
 ```
 
 Here the end is marked in the run itself (`run.step` past the last step), so a reload after the test does not report it again.
+
+Next: [Recipes](07-recipes/index.md).

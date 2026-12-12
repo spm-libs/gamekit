@@ -97,3 +97,5 @@ func chop(slot: number) -> void {
     if (inventory.wear(slot)) engine.log("the axe broke")
 }
 ```
+
+Next: [Effect timers on the HUD](05-effect-timers.md).

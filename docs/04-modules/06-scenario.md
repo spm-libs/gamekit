@@ -66,3 +66,5 @@ A `reload` step moves `run.step` past itself and then calls `reload`, so the nex
 ## Step
 
 `Step` is one entry of the list: `run?`, `seconds?`, `until?`, `label?`, `reload?`. The context's methods make them; a list can also be written by hand.
+
+Next: [inventory](07-inventory.md).

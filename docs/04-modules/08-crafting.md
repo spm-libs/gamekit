@@ -92,3 +92,5 @@ A [slot inventory](07-inventory.md) can be the stock as it is; anything with `co
 `craft` takes a snapshot before it changes anything and restores it when a `take` or a `give` fails, so a stock whose `give` fills what it can and returns `false` is rolled back as a whole.
 
 The discovered recipes live in the crafting object and start over on a hot-reload. To keep them, keep `discovered()` with a [keeper](04-keep.md) and have each `discover()` check that list first. See [Inventory and crafting](../07-recipes/04-inventory-crafting.md).
+
+Next: [effects](09-effects.md).

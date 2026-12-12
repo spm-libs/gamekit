@@ -91,3 +91,5 @@ host.onFrame(() => { inventory.invalidate() })
 ```
 
 The inventory can be the stock of a [crafting](08-crafting.md) table as it is.
+
+Next: [crafting](08-crafting.md).

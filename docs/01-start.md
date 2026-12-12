@@ -59,3 +59,5 @@ The engine then loads `dist/main.js` and evaluates it as a script. `node build.m
 - [Modules](04-modules/index.md): what else the kit has.
 - [Recipes](07-recipes/index.md): hot-reload state, save files, inventory with crafting and more.
 - [Things to know](08-notes.md) before the project grows.
+
+Next: [Installation](02-installation.md).

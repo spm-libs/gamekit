@@ -93,3 +93,5 @@ Before each build the plugin checks every `.slim` file of the project, `packages
 ## embeddedOptions
 
 `embeddedOptions({ entryPoints, outdir, plugins, target = "es2020", sourcemap = true })` returns esbuild options: `bundle`, `format: "iife"`, `platform: "neutral"`, a `"use strict";` banner, the `target` and `sourcemap` given, and `logLevel: "info"`. `entryPoints`, `outdir` and `plugins` are passed as they are; add any other esbuild option to the object it returns.
+
+Next: [Testing](06-testing.md).

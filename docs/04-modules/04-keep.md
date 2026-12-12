@@ -79,3 +79,5 @@ export func loadText(text: string) -> void {
 ```
 
 Loading puts the saved values in the store and reloads the scripts: every `keep` line then hands back its value. The `loading` flag matters: `stash()` writes the current values over the store, so the reload that loads a save must not stash. See [Save files](../07-recipes/02-save-files.md) for the whole flow.
+
+Next: [commands](05-commands.md).

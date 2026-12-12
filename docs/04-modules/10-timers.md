@@ -33,3 +33,5 @@ With `ready`, the first `tick` returns `true`: what the timer does happens on th
 A timer that fires starts its period over from that frame. It does not catch up: after a long pause, one `tick` returns `true` once, not once for every period missed. For something that must happen a set number of times, count the time yourself.
 
 The period is fixed when the timer is made. For one that changes, such as a setting in minutes, count the time yourself or make a new timer when it changes.
+
+Next: [Building](../05-build.md).

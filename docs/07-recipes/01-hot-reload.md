@@ -50,3 +50,5 @@ Nothing is copied: the object itself survives, so it needs no saver. It holds wh
 - Module variables, unless kept.
 - Handlers registered with the engine: every run of the scripts registers them again, so an engine that keeps old handlers across a reload has to drop them itself.
 - Objects the kit makes, such as an inventory's counts or a crafting table's discovered recipes: keep what they hold (see [Inventory and crafting](04-inventory-crafting.md)).
+
+Next: [Save files](02-save-files.md).

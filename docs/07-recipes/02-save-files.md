@@ -50,3 +50,5 @@ How it works:
 Where the text goes (a file, local storage, a server) is the engine's: pass `saveText()` to it and `loadText` what it reads back.
 
 A key that is in the save but has no `keep` line any more stays in the store unused; a `keep` line that has nothing in the save keeps its starting value.
+
+Next: [An engine package](03-engine-package.md).

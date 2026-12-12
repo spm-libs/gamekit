@@ -39,3 +39,5 @@ flying = true
 - `tick` is called every frame with the whole list, and returns `true` only when a shown number changed or an effect came or went. Draw the HUD then.
 
 `engine.log` stands for whatever draws the HUD in your engine.
+
+Next: [Things to know](../08-notes.md).

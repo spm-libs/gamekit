@@ -32,3 +32,5 @@ Only `keep` needs a [`GameHost`](../03-host.md); the other modules take what the
 `commands` needs std in `packages/std`: see [Installation](../02-installation.md#the-standard-library).
 
 The names of the exported types are global across a Slim project: don't give a type of your own one of these names. See [Things to know](../08-notes.md).
+
+Next: [math](01-math.md).

@@ -30,3 +30,5 @@ All parameters and results are `number`.
 `damp` is for a value that follows another every frame: a fog density, a camera, a volume. It gives the same result whatever the frame rate: ten frames of 0.1 s land where a hundred of 0.01 s do.
 
 `moveTowards` moves at a steady speed instead: give it `speed * dt` as the step.
+
+Next: [format](02-format.md).

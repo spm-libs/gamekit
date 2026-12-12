@@ -46,3 +46,5 @@ A game then imports `@myengine/gamehost` and `@myengine/events` instead of writi
 ## Names
 
 Types are matched by name across the whole project. Give the traits that type an engine's globals names that can't clash with a game's or a library's own, such as an `Api` ending (`WorldApi`, `PlayerApi`), and never reuse the kit's type names (see [Things to know](../08-notes.md)).
+
+Next: [Inventory and crafting](04-inventory-crafting.md).

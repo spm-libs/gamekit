@@ -66,3 +66,5 @@ An engine that runs the scripts in a fresh context on every reload has to keep t
 
 - [Building](05-build.md): passing the host file to the build.
 - [Keeping state over a hot-reload](07-recipes/01-hot-reload.md): what `persistent` is for.
+
+Next: [Modules](04-modules/index.md).

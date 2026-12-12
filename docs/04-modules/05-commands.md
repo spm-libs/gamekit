@@ -55,3 +55,5 @@ func typed(line: string) -> void {
 
 typed("/help")
 ```
+
+Next: [scenario](06-scenario.md).

@@ -52,3 +52,5 @@ session.keep("effect-clock", () => clock.snapshot(), (saved) => { clock.restore(
 ```
 
 The first `tick` after `restore` returns `true`, so the interface is drawn again.
+
+Next: [timers](10-timers.md).
